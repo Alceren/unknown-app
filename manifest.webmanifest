@@ -1,0 +1,10 @@
+{
+  "name": "UNKNOWN — Keşfet, Öğren, Geliş",
+  "short_name": "UNKNOWN",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0b12",
+  "theme_color": "#100d18",
+  "description": "Kişisel keşif, gelişim, bilgi, finans ve günlük uygulaması.",
+  "icons": []
+}

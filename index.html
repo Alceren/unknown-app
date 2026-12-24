@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100d18">
+<meta name="description" content="UNKNOWN — Keşfet, Öğren, Geliş. Kişisel keşif ve gelişim alanın.">
+<link rel="manifest" href="manifest.webmanifest">
+<title>UNKNOWN — Keşfet, Öğren, Geliş</title>
+<style>
+:root{--bg:#0d0b12;--panel:#17131f;--panel2:#201a2b;--line:#30283d;--text:#f4effa;--muted:#a99db7;--purple:#a879ff;--purple2:#7043bd;--cyan:#70d8d1;--gold:#f3c879;--red:#f08a9a;--radius:18px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#302044 0,transparent 40%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1120px;margin:auto;padding:18px 18px 100px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 24px}.brand{display:flex;align-items:center;gap:11px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#b68aff,#57318e);display:grid;place-items:center;font-weight:900;box-shadow:0 8px 30px #8b5bd944}.brand h1{font-size:17px;letter-spacing:3px;margin:0}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1.5px;margin-top:3px}.pill{border:1px solid var(--line);background:#17131f;color:var(--muted);border-radius:999px;padding:8px 12px;font-size:12px}
+h2{font-size:25px;margin:0 0 7px}h3{font-size:15px;margin:0 0 12px}.muted{color:var(--muted)}.small{font-size:12px}.hero{background:linear-gradient(120deg,#251b35,#171320 70%);border:1px solid #49365e;border-radius:24px;padding:22px;position:relative;overflow:hidden;margin-bottom:16px}.hero:after{content:"✦";position:absolute;right:25px;top:6px;font-size:110px;color:#b78aff18}.hero p{color:#c4b8d0;max-width:600px;line-height:1.5;margin:8px 0 18px}.hero-row{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.level{display:flex;align-items:center;gap:12px}.level-icon{width:54px;height:54px;border-radius:17px;background:#3a2853;display:grid;place-items:center;font-size:25px}.level strong{font-size:21px}.progress{height:7px;background:#352b42;border-radius:99px;overflow:hidden;margin-top:8px;min-width:150px}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--purple),var(--cyan));border-radius:99px}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:13px}.card{background:linear-gradient(145deg,#1b1724,#15121b);border:1px solid var(--line);border-radius:var(--radius);padding:17px;min-width:0}.span-8{grid-column:span 8}.span-4{grid-column:span 4}.span-6{grid-column:span 6}.span-12{grid-column:span 12}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.stat{background:#211b2b;border:1px solid #332940;padding:12px;border-radius:14px}.stat b{font-size:20px;display:block}.stat span{font-size:11px;color:var(--muted)}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:24px 0 12px}.section-head h2{font-size:19px}.btn{border:0;border-radius:12px;background:linear-gradient(135deg,#a879ff,#7545bf);color:white;padding:10px 14px;font-weight:650;font-size:13px}.btn.secondary{background:#292234;border:1px solid #453653;color:#e7dcf4}.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--muted)}.btn.danger{background:#47222d;color:#ffc5ce}.actions{display:flex;gap:8px;flex-wrap:wrap}.tabs{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#100d18ed;backdrop-filter:blur(16px);border-top:1px solid var(--line);display:flex;justify-content:center;padding:9px 6px calc(9px + env(safe-area-inset-bottom));gap:4px}.tab{border:0;background:transparent;color:#94889f;padding:8px 12px;border-radius:12px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;min-width:62px}.tab i{font-style:normal;font-size:19px}.tab.active{background:#2a2038;color:#d7baff}.view{display:none}.view.active{display:block}.item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid #2b2434}.item:last-child{border-bottom:0}.item-main{min-width:0}.item-main b{display:block;font-size:13px}.item-main small{color:var(--muted)}.tag{font-size:10px;color:#d6baff;background:#392a4d;padding:5px 8px;border-radius:99px;white-space:nowrap}.field{display:grid;gap:6px;margin:10px 0}.field label{font-size:12px;color:var(--muted)}input,textarea,select{width:100%;background:#100e16;color:var(--text);border:1px solid #3b3148;border-radius:11px;padding:11px;outline:none}textarea{min-height:95px;resize:vertical}input:focus,textarea:focus,select:focus{border-color:var(--purple)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.empty{color:var(--muted);font-size:13px;padding:14px 0}.attribute{margin:13px 0}.attribute-top{display:flex;justify-content:space-between;font-size:12px;margin-bottom:7px}.knowledge{background:#211b2b;border:1px solid #332940;border-radius:14px;padding:14px;margin:9px 0}.knowledge p{color:#b9adca;font-size:12px;line-height:1.55;margin:7px 0}.toast{position:fixed;top:16px;left:50%;transform:translateX(-50%);background:#312442;border:1px solid #72549a;padding:10px 16px;border-radius:12px;z-index:10;display:none;font-size:13px}.modal{position:fixed;inset:0;background:#0009;z-index:8;display:none;align-items:flex-end;justify-content:center;padding:15px}.modal.open{display:flex}.modal-box{width:min(100%,520px);max-height:85vh;overflow:auto;background:#191521;border:1px solid #514060;border-radius:22px;padding:19px}.modal-head{display:flex;justify-content:space-between;align-items:center}.close{background:transparent;border:0;color:var(--muted);font-size:22px}.footnote{font-size:11px;color:#81758c;line-height:1.5;margin-top:18px}.badge-icon{font-size:22px}.welcome{font-size:12px;color:var(--muted)}
+@media(max-width:700px){.app{padding:13px 13px 100px}.span-8,.span-4,.span-6{grid-column:span 12}.statrow{grid-template-columns:repeat(3,1fr)}.hero{padding:18px}.tab{min-width:0;flex:1;padding:8px 3px}.tab span{font-size:9px}.brand h1{font-size:15px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">U</div><div><h1>UNKNOWN</h1><small>DISCOVER · LEARN · EVOLVE</small></div></div>
+ <button class="pill" id="exportBtn">↧ Verilerim</button>
+</header>
+
+<main>
+<section class="view active" id="home">
+ <div class="hero">
+  <div class="welcome" id="dateText">BUGÜNÜN YOLCULUĞU</div>
+  <h2>Her gün yeni bir keşif.</h2>
+  <p>Hayat bir yarış değil. Keşfedilmeyi bekleyen bir yolculuk. Küçük adımlarını kaydet, kendi dünyanı oluştur.</p>
+  <div class="hero-row">
+   <div class="level"><div class="level-icon">✦</div><div><div class="small muted">KARAKTER SEVİYESİ</div><strong id="levelText">Seviye 1</strong><div class="progress"><span id="levelBar" style="width:0%"></span></div><small class="muted" id="xpText">0 / 100 XP</small></div></div>
+   <button class="btn" onclick="openTask()">+ Görev ekle</button>
+  </div>
+ </div>
+ <div class="grid">
+  <div class="card span-8"><h3>◈ Gelişim alanların</h3><div id="attributes"></div></div>
+  <div class="card span-4"><h3>◉ Genel bakış</h3><div class="statrow"><div class="stat"><b id="taskCount">0</b><span>Görev</span></div><div class="stat"><b id="placeCount">0</b><span>Keşif</span></div><div class="stat"><b id="entryCount">0</b><span>Not</span></div></div><div style="margin-top:15px"><small class="muted">Finansal hedef ilerlemesi</small><div class="progress"><span id="goalBar" style="width:0%"></span></div><small class="muted" id="goalText">Henüz hedef eklenmedi</small></div></div>
+  <div class="card span-6"><div class="section-head" style="margin:0 0 8px"><h3>Bugünün görevleri</h3><button class="btn ghost" onclick="showView('growth')">Tümü</button></div><div id="homeTasks"></div></div>
+  <div class="card span-6"><h3>✧ Günün keşfi</h3><div id="dailyDiscovery"></div></div>
+ </div>
+</section>
+
+<section class="view" id="explore">
+ <div class="section-head"><div><div class="welcome">DÜNYANI GENİŞLET</div><h2>Keşfet</h2></div><button class="btn" onclick="openPlace()">+ Yer ekle</button></div>
+ <div class="card"><h3>Bir gün görmek istediklerin</h3><p class="muted small">Gitmek istediğin yerleri, deneyimleri ve anılarını burada biriktir.</p><div id="places"></div></div>
+ <div class="footnote">Harita servisi gerektirmeyen kişisel keşif listesi. İleride ücretsiz harita entegrasyonu eklenebilir.</div>
+</section>
+
+<section class="view" id="growth">
+ <div class="section-head"><div><div class="welcome">KÜÇÜK ADIMLAR, GERÇEK İLERLEME</div><h2>Gelişim</h2></div><button class="btn" onclick="openTask()">+ Görev</button></div>
+ <div class="card"><h3>Karakter özellikleri</h3><div id="growthAttributes"></div></div>
+ <div class="section-head"><h2>Görevlerin</h2><span class="muted small">Tamamladıkça XP kazan</span></div>
+ <div class="card"><div id="tasks"></div></div>
+</section>
+
+<section class="view" id="knowledge">
+ <div class="section-head"><div><div class="welcome">MERAK ET · ARAŞTIR · ÖĞREN</div><h2>Bilgi</h2></div></div>
+ <div class="card"><div class="field"><label>Bilgi ara</label><input id="knowledgeSearch" placeholder="Örn. hayvanlar, uzay, psikoloji..." oninput="renderKnowledge()"></div><div id="articles"></div></div>
+ <p class="footnote">Başlangıç içerikleri örnek bilgilendirme metinleridir. Tıbbi, finansal veya bilimsel kararlar için güvenilir kaynakları ayrıca kontrol et.</p>
+</section>
+
+<section class="view" id="profile">
+ <div class="section-head"><div><div class="welcome">KENDİ YOLCULUĞUN</div><h2>Profil & Finans</h2></div></div>
+ <div class="card">
+  <h3>Profilin</h3><div class="field"><label>Görünen ad</label><input id="username" placeholder="Adını yaz"></div><button class="btn secondary" onclick="saveName()">Kaydet</button>
+ </div>
+ <div class="section-head"><h2>Finansal özgürlük</h2><button class="btn" onclick="openTransaction()">+ İşlem</button></div>
+ <div class="card">
+  <div class="statrow"><div class="stat"><b id="balance">₺0</b><span>Bakiye farkı</span></div><div class="stat"><b id="income">₺0</b><span>Gelir</span></div><div class="stat"><b id="expense">₺0</b><span>Gider</span></div></div>
+  <div class="field"><label>Finansal hedef adı</label><input id="goalName" placeholder="Örn. Seyahat birikimi"></div>
+  <div class="formgrid"><div class="field"><label>Hedef tutar (₺)</label><input id="goalTarget" type="number" min="0" placeholder="50000"></div><div class="field"><label>Mevcut birikim (₺)</label><input id="goalSaved" type="number" min="0" placeholder="0"></div></div>
+  <button class="btn secondary" onclick="saveGoal()">Hedefi kaydet</button>
+  <div class="section-head"><h3>Son işlemler</h3></div><div id="transactions"></div>
+ </div>
+ <div class="section-head"><h2>Kişisel günlüğüm</h2><button class="btn" onclick="openJournal()">+ Yaz</button></div>
+ <div class="card"><div id="journal"></div></div>
+ <div class="footnote">Verilerin bu tarayıcıda ve cihazında saklanır. Tarayıcı verilerini temizlemek kayıtlarını silebilir. Düzenli olarak “Verilerim” bölümünden yedek al.</div>
+</section>
+</main>
+</div>
+
+<nav class="tabs">
+ <button class="tab active" data-view="home" onclick="showView('home')"><i>⌂</i><span>Ana Sayfa</span></button>
+ <button class="tab" data-view="explore" onclick="showView('explore')"><i>⌖</i><span>Keşfet</span></button>
+ <button class="tab" data-view="growth" onclick="showView('growth')"><i>✧</i><span>Gelişim</span></button>
+ <button class="tab" data-view="knowledge" onclick="showView('knowledge')"><i>◈</i><span>Bilgi</span></button>
+ <button class="tab" data-view="profile" onclick="showView('profile')"><i>◉</i><span>Profil</span></button>
+</nav>
+
+<div class="modal" id="modal"><div class="modal-box"><div class="modal-head"><h3 id="modalTitle">Yeni kayıt</h3><button class="close" onclick="closeModal()">×</button></div><div id="modalBody"></div></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const KEY='unknown_app_v1';
+const attrs=[['physical','Fiziksel güç','Kas, kondisyon ve hareket'],['mental','Zihinsel güç','Denge, farkındalık ve disiplin'],['finance','Finansal zeka','Birikim ve finansal öğrenme'],['knowledge','Bilgi','Öğrenme ve araştırma'],['social','Sosyal beceriler','İletişim ve deneyim']];
+const articles=[
+ {title:'Karıncalar yollarını nasıl bulur?',cat:'Hayvanlar',body:'Birçok karınca türü yiyecek ile yuva arasında ilerlerken feromon adı verilen kimyasal izler bırakır. Diğer karıncalar bu izleri takip edebilir. Bazı türler ayrıca güneşin konumundan ve çevresel işaretlerden yararlanır.'},
+ {title:'Uyku neden önemlidir?',cat:'Bilim',body:'Uyku; öğrenme, hafıza, bağışıklık ve duygu düzenleme gibi süreçlerle ilişkilidir. Düzenli uyku saatleri ve yeterli uyku süresi genel sağlığı destekler.'},
+ {title:'Alışkanlıklar nasıl oluşur?',cat:'Psikoloji',body:'Alışkanlıklar genellikle bir ipucu, davranış ve sonuç döngüsü içinde pekişir. Küçük, tekrarlanabilir adımlar başlamak için büyük hedeflerden daha yönetilebilir olabilir.'},
+ {title:'Işık yılı nedir?',cat:'Uzay',body:'Işık yılı zaman değil, mesafe birimidir. Işığın boşlukta bir yılda aldığı yolu ifade eder ve astronomide yıldızlar arasındaki çok büyük uzaklıkları anlatmak için kullanılır.'},
+ {title:'Ahtapotların sinir sistemi',cat:'Hayvanlar',body:'Ahtapotların sinir sisteminin önemli bir bölümü kollarında dağılmıştır. Bu yapı, kolların çevreyi keşfetmesine ve bazı hareketleri yerel olarak koordine etmesine yardımcı olur.'},
+ {title:'Yeni bir dili öğrenmek',cat:'Kişisel gelişim',body:'Düzenli kısa tekrarlar, aktif hatırlama ve dili gerçek bağlamlarda kullanmak öğrenmeyi destekler. Her gün birkaç kelimeyi cümle içinde kullanmak iyi bir başlangıç olabilir.'}
+];
+let data=load();
+function fresh(){return {name:'Gezgin',xp:0,attrs:{physical:0,mental:0,finance:0,knowledge:0,social:0},tasks:[],places:[],transactions:[],journal:[],goal:{name:'',target:0,saved:0}}}
+function load(){try{return {...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){return fresh()}}
+function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function money(n){return new Intl.NumberFormat('tr-TR',{style:'currency',currency:'TRY',maximumFractionDigits:0}).format(Number(n)||0)}
+function toast(t){let el=document.getElementById('toast');el.textContent=t;el.style.display='block';setTimeout(()=>el.style.display='none',2200)}
+function showView(v){document.querySelectorAll('.view').forEach(x=>x.classList.toggle('active',x.id===v));document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.dataset.view===v));window.scrollTo(0,0);render()}
+function level(){return Math.floor(data.xp/100)+1}
+function bar(n){return Math.min(100,Math.max(0,n))}
+function attrHTML(){return attrs.map(([k,n,d])=>`<div class="attribute"><div class="attribute-top"><span>${n}<small class="muted"> · ${d}</small></span><b>${data.attrs[k]||0} XP</b></div><div class="progress"><span style="width:${bar((data.attrs[k]||0)/2)}%"></span></div></div>`).join('')}
+function render(){
+ document.getElementById('dateText').textContent=new Date().toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'}).toLocaleUpperCase('tr-TR');
+ document.getElementById('levelText').textContent='Seviye '+level();document.getElementById('levelBar').style.width=(data.xp%100)+'%';document.getElementById('xpText').textContent=(data.xp%100)+' / 100 XP · Toplam '+data.xp+' XP';
+ document.getElementById('attributes').innerHTML=attrHTML();document.getElementById('growthAttributes').innerHTML=attrHTML();
+ const pending=data.tasks.filter(t=>!t.done);document.getElementById('taskCount').textContent=data.tasks.filter(t=>t.done).length;document.getElementById('placeCount').textContent=data.places.filter(p=>p.visited).length;document.getElementById('entryCount').textContent=data.journal.length;
+ document.getElementById('homeTasks').innerHTML=pending.slice(0,4).map(taskHTML).join('')||'<div class="empty">Henüz açık görevin yok. Küçük bir adımla başla.</div>';
+ document.getElementById('tasks').innerHTML=data.tasks.map(taskHTML).join('')||'<div class="empty">Henüz görev eklemedin.</div>';
+ document.getElementById('places').innerHTML=data.places.map((p,i)=>`<div class="item"><div class="item-main"><b>${esc(p.name)}</b><small>${esc(p.location||p.category)} · ${p.visited?'Ziyaret edildi':'Gitmek istiyorum'}</small>${p.note?`<small>${esc(p.note)}</small>`:''}</div><div class="actions"><button class="btn ghost" onclick="togglePlace(${i})">${p.visited?'Geri al':'Gittim'}</button><button class="btn ghost" onclick="deleteItem('places',${i})">×</button></div></div>`).join('')||'<div class="empty">Henüz keşif eklemedin.</div>';
+ document.getElementById('articles').innerHTML=articles.filter(a=>(a.title+' '+a.cat+' '+a.body).toLocaleLowerCase('tr').includes((document.getElementById('knowledgeSearch')?.value||'').toLocaleLowerCase('tr'))).map(a=>`<div class="knowledge"><span class="tag">${a.cat}</span><h3 style="margin:9px 0 4px">${a.title}</h3><p>${a.body}</p></div>`).join('')||'<div class="empty">Aramana uygun içerik bulunamadı.</div>';
+ document.getElementById('dailyDiscovery').innerHTML=`<span class="tag">${articles[new Date().getDate()%articles.length].cat}</span><h3 style="margin:10px 0 5px">${articles[new Date().getDate()%articles.length].title}</h3><p class="muted small">${articles[new Date().getDate()%articles.length].body}</p><button class="btn ghost" onclick="showView('knowledge')">Daha fazlasını keşfet</button>`;
+ document.getElementById('goalName').value=data.goal.name||'';document.getElementById('goalTarget').value=data.goal.target||'';document.getElementById('goalSaved').value=data.goal.saved||'';
+ const pct=data.goal.target?bar(data.goal.saved/data.goal.target*100):0;document.getElementById('goalBar').style.width=pct+'%';document.getElementById('goalText').textContent=data.goal.target?`${money(data.goal.saved)} / ${money(data.goal.target)} · %${Math.round(pct)}`:'Henüz hedef eklenmedi';
+ let inc=data.transactions.filter(t=>t.type==='income').reduce((s,t)=>s+t.amount,0),out=data.transactions.filter(t=>t.type==='expense').reduce((s,t)=>s+t.amount,0);
+ document.getElementById('income').textContent=money(inc);document.getElementById('expense').textContent=money(out);document.getElementById('balance').textContent=money(inc-out);
+ document.getElementById('transactions').innerHTML=data.transactions.slice().reverse().slice(0,8).map((t,i)=>`<div class="item"><div class="item-main"><b>${esc(t.title)}</b><small>${esc(t.date)} · ${t.type==='income'?'Gelir':'Gider'}</small></div><b style="color:${t.type==='income'?'var(--cyan)':'var(--red)'}">${t.type==='income'?'+':'−'}${money(t.amount)}</b></div>`).join('')||'<div class="empty">Henüz finansal işlem yok.</div>';
+ document.getElementById('journal').innerHTML=data.journal.slice().reverse().map((j,i)=>`<div class="item"><div class="item-main"><b>${esc(j.title)}</b><small>${esc(j.date)} · ${esc(j.category)}</small><small>${esc(j.body).slice(0,120)}</small></div><button class="btn ghost" onclick="deleteJournal(${data.journal.length-1-i})">×</button></div>`).join('')||'<div class="empty">Henüz günlük kaydın yok.</div>';
+ document.getElementById('username').value=data.name||'';
+}
+function taskHTML(t){let i=data.tasks.indexOf(t);return `<div class="item"><div class="item-main"><b style="${t.done?'text-decoration:line-through;color:var(--muted)':''}">${esc(t.title)}</b><small>${esc(t.category)} · ${t.xp} XP</small></div><div class="actions">${t.done?'<span class="tag">Tamamlandı</span>':`<button class="btn secondary" onclick="completeTask(${i})">Tamamla</button>`}<button class="btn ghost" onclick="deleteItem('tasks',${i})">×</button></div></div>`}
+function openModal(title,body){document.getElementById('modalTitle').textContent=title;document.getElementById('modalBody').innerHTML=body;document.getElementById('modal').classList.add('open')}
+function closeModal(){document.getElementById('modal').classList.remove('open')}
+function openTask(){openModal('Yeni görev',`<form onsubmit="addTask(event)"><div class="field"><label>Görev adı</label><input name="title" required maxlength="90" placeholder="Örn. 20 dakika yürüyüş"></div><div class="field"><label>Gelişim alanı</label><select name="category">${attrs.map(a=>`<option value="${a[0]}">${a[1]}</option>`).join('')}</select></div><div class="field"><label>Kazanılacak XP</label><select name="xp"><option>10</option><option>20</option><option>30</option><option>50</option></select></div><button class="btn" style="width:100%">Görevi oluştur</button></form>`)}
+function addTask(e){e.preventDefault();let f=new FormData(e.target);data.tasks.push({title:f.get('title'),category:f.get('category'),xp:Number(f.get('xp')),done:false});save();closeModal();toast('Görev eklendi')}
+function completeTask(i){let t=data.tasks[i];if(!t||t.done)return;t.done=true;data.xp+=t.xp;data.attrs[t.category]=(data.attrs[t.category]||0)+t.xp;save();toast('Görev tamamlandı · +'+t.xp+' XP')}
+function openPlace(){openModal('Yeni keşif',`<form onsubmit="addPlace(event)"><div class="field"><label>Yer veya deneyim</label><input name="name" required placeholder="Örn. Kapadokya"></div><div class="formgrid"><div class="field"><label>Şehir / ülke</label><input name="location" placeholder="Nevşehir, Türkiye"></div><div class="field"><label>Kategori</label><select name="category"><option>Seyahat</option><option>Doğa</option><option>Hayvanlar</option><option>Kültür</option><option>Macera</option><option>Yemek</option><option>Diğer</option></select></div></div><div class="field"><label>Not (isteğe bağlı)</label><textarea name="note" placeholder="Neden görmek istiyorsun?"></textarea></div><button class="btn" style="width:100%">Keşif ekle</button></form>`)}
+function addPlace(e){e.preventDefault();let f=new FormData(e.target);data.places.push({name:f.get('name'),location:f.get('location'),category:f.get('category'),note:f.get('note'),visited:false});save();closeModal();toast('Keşif listene eklendi')}
+function togglePlace(i){data.places[i].visited=!data.places[i].visited;if(data.places[i].visited){data.xp+=15;data.attrs.knowledge+=15}save();toast(data.places[i].visited?'Keşif tamamlandı · +15 XP':'Ziyaret durumu güncellendi')}
+function openTransaction(){openModal('Finansal işlem',`<form onsubmit="addTransaction(event)"><div class="field"><label>İşlem türü</label><select name="type"><option value="income">Gelir</option><option value="expense">Gider</option></select></div><div class="field"><label>Açıklama</label><input name="title" required placeholder="Örn. Maaş / Market"></div><div class="field"><label>Tutar (₺)</label><input name="amount" type="number" min="0.01" step="0.01" required></div><button class="btn" style="width:100%">Kaydet</button></form>`)}
+function addTransaction(e){e.preventDefault();let f=new FormData(e.target);data.transactions.push({type:f.get('type'),title:f.get('title'),amount:Number(f.get('amount')),date:new Date().toLocaleDateString('tr-TR')});save();closeModal();toast('İşlem kaydedildi')}
+function saveGoal(){data.goal={name:document.getElementById('goalName').value,target:Number(document.getElementById('goalTarget').value)||0,saved:Number(document.getElementById('goalSaved').value)||0};save();toast('Finansal hedef kaydedildi')}
+function openJournal(){openModal('Günlüğe yaz',`<form onsubmit="addJournal(event)"><div class="field"><label>Başlık</label><input name="title" required placeholder="Bugün aklımdan geçenler..."></div><div class="field"><label>Kategori</label><select name="category"><option>Düşünceler</option><option>Deneyimler</option><option>Fikirler</option><option>Şiirler</option><option>Hedefler</option><option>Anılar</option></select></div><div class="field"><label>İçerik</label><textarea name="body" required placeholder="Yazmaya başla..."></textarea></div><button class="btn" style="width:100%">Kaydet</button></form>`)}
+function addJournal(e){e.preventDefault();let f=new FormData(e.target);data.journal.push({title:f.get('title'),category:f.get('category'),body:f.get('body'),date:new Date().toLocaleDateString('tr-TR')});save();closeModal();toast('Günlüğün kaydedildi')}
+function deleteJournal(i){if(confirm('Bu günlük kaydını silmek istiyor musun?')){data.journal.splice(i,1);save()}}
+function deleteItem(k,i){if(confirm('Bu kaydı silmek istiyor musun?')){data[k].splice(i,1);save()}}
+function saveName(){data.name=document.getElementById('username').value.trim()||'Gezgin';save();toast('Profil güncellendi')}
+document.getElementById('exportBtn').addEventListener('click',()=>{let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='unknown-yedek-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(a.href);toast('Yedek dosyası indirildi')});
+if('serviceWorker' in navigator && location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+render();
+</script>
+</body></html>
